@@ -1,0 +1,81 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    min-height: 100vh;
+    background-color: #F1E2B3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+.home-link {
+    position: fixed;
+    top: 30px;
+    left: 30px;
+    color: #333;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.home-link:hover {
+    color: #C74B00;
+}
+
+.author-card {
+    background-color: white;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    padding: 60px;
+    max-width: 1200px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+.author-img-box {
+    width: 50%;
+}
+
+.author-img-box img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+}
+
+.author-text-box {
+    width: 60%;
+}
+
+.author-heading {
+    font-size: 32px;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.author-text {
+    font-size: 18px;
+    line-height: 1.7;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+.author-text a {
+    color: #C74B00;
+    text-decoration: none;
+}
+
+.author-text a:hover {
+    color: #40916C;
+}
